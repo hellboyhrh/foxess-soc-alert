@@ -24,3 +24,31 @@ The following Telegram values were collected:
 These values are treated as secrets and are not stored in the repository.
 
 They will be added to Pipedream as environment variables.
+
+
+## Step 3: Configure Pipedream Workflow
+
+A scheduled workflow was created in Pipedream.
+
+Workflow configuration:
+- Trigger type: Scheduled Interval
+- Frequency: Every 5 minutes
+- Runtime: Node.js
+
+Environment variables configured:
+- FOXESS_API_KEY
+- TELEGRAM_BOT_TOKEN
+- TELEGRAM_CHAT_ID
+- BATTERY_SOC_THRESHOLD
+
+## Step 4: Test Telegram Notifications
+
+A Node.js workflow step was created to send Telegram notifications using the Telegram Bot API.
+
+The workflow was successfully tested and confirmed operational.
+
+Notification example:
+
+```text
+✅ FoxESS SOC Alert workflow test successful
+```

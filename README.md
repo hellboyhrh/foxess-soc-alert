@@ -14,6 +14,18 @@ The goal of this project is to:
 - Practice secure handling of API keys and secrets
 - Build a portfolio-ready automation project
 
+## Current Progress
+
+Successfully completed:
+
+- Pipedream workflow creation
+- Scheduled automation trigger
+- Telegram Bot integration
+- Secure environment variable configuration
+- End-to-end Telegram notification testing
+
+The workflow successfully sends Telegram notifications from Pipedream using secure environment variables.
+
 ## Technologies Used
 
 - FoxESS Cloud API
