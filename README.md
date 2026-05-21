@@ -26,6 +26,24 @@ Successfully completed:
 
 The workflow successfully sends Telegram notifications from Pipedream using secure environment variables.
 
+## FoxESS API Integration Completed
+
+Successfully implemented:
+
+- FoxESS API authentication
+- MD5 request signing
+- Real-time inverter querying
+- Battery SOC extraction
+- Automated Telegram alerting
+- Threshold-based notification logic
+
+The workflow now:
+1. Runs every 5 minutes
+2. Queries the FoxESS Cloud API
+3. Retrieves battery SOC
+4. Compares SOC against threshold
+5. Sends Telegram alerts when SOC falls below 20%
+
 ## Technologies Used
 
 - FoxESS Cloud API
