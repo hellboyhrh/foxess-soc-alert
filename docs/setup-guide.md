@@ -63,3 +63,12 @@ The device serial number is stored as a Pipedream environment variable:
 
 ```text
 FOXESS_DEVICE_SN
+
+## Step 6: Add Alert State Management
+
+A Pipedream Data Store was added to prevent repeated Telegram alerts.
+
+Data store name:
+
+```text
+foxess_soc_alert_state
