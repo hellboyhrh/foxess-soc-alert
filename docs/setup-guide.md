@@ -52,3 +52,14 @@ Notification example:
 ```text
 ✅ FoxESS SOC Alert workflow test successful
 ```
+
+## Step 5: Add FoxESS Device Serial Number
+
+The FoxESS device serial number was collected from the FoxESS Cloud portal.
+
+This value identifies which inverter/device the API should query.
+
+The device serial number is stored as a Pipedream environment variable:
+
+```text
+FOXESS_DEVICE_SN
